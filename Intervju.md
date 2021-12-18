@@ -8,7 +8,7 @@
 
 4. Ako je odgovor na pitanje 3 "da", kako želite da izgleda account? Da li želite da bude milimalan, samo najpotrebnije informacije za validaciju osobe ili želite da ima još nekih opcija?
 
-5. DODATO PITANJE VEZANO ZA PITANJE 4
+5. DODATNO PITANJE VEZANO ZA PITANJE 4
 Da li želite da account možda ima opciju za pracenje statistike rezultata izbora, da se u svakom trenutku update-uje stanje na tabeli i da se zna ko pobjeđuje?
 
 6. Ako je odgovor na pitanje 5 "da", hoćemo li dozovoliti da svi vide statistiku live ili samo registrovani korisnici?
